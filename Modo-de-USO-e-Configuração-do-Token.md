@@ -1,5 +1,3 @@
-**o Stt Google tem como objetivo reproduzir audio configurado em Variavel ( URA e Discador Mailing )**
-
  EXEMPLOS DE USO : 
 
 **URA + Discador + Mailing**
