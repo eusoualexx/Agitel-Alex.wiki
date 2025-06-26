@@ -16,7 +16,7 @@
 
 Integrações > Intração de áudio ( Após liberação do Modulo )
 
-![image](https://github.com/user-attachments/assets/8964a100-55d0-4c9a-a512-7b2fb3563237)
+![image](https://github.com/user-attachments/assets/2befbd94-ed79-4244-87ad-2423ad83199e)
 
 1 - Habilitar e inserir o token Google.
 
