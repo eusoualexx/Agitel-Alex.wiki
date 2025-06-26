@@ -22,3 +22,4 @@ Integrações > Intração de áudio ( Após liberação do Modulo )
 
 2 - Inserir o Token e Salvar, o limite de utilizando pode colocar o maximo 100000000.
 
+3 - Quando inserir o token, aguarde um pouco e atualize a tela para verificar se o status ficou verde.
