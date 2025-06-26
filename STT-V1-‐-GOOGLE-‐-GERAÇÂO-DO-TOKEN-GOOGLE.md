@@ -27,7 +27,7 @@
 
 ![image](https://github.com/user-attachments/assets/f4986ae4-1cf5-4453-a208-7b88c1882832)
 
-7 - Chave gerada, só inserir nos sistema utilizaveis.
+7 - Chave gerada, só inserir nos sistemas utilizaveis.
 
 ![image](https://github.com/user-attachments/assets/b6eab7b7-d478-4899-bebe-dbb8e70b0395)
 
