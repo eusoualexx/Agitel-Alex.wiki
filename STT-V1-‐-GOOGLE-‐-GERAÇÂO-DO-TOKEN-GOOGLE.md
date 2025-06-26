@@ -32,7 +32,7 @@
 ![image](https://github.com/user-attachments/assets/b6eab7b7-d478-4899-bebe-dbb8e70b0395)
 
 
-OBS: cuidado com a divulgação da mesma.
+**OBS: cuidado com a divulgação da mesma.**
 
 
 
