@@ -23,5 +23,18 @@
 
 ![image](https://github.com/user-attachments/assets/40da840c-7f92-45b8-9503-4df3fde5c5d4)
 
+6 - Gerar o Token para acesso. Voltamos para APIs > Credencias.
+
+![image](https://github.com/user-attachments/assets/f4986ae4-1cf5-4453-a208-7b88c1882832)
+
+7 - Chave gerada, só inserir nos sistema utilizaveis.
+
+![image](https://github.com/user-attachments/assets/b6eab7b7-d478-4899-bebe-dbb8e70b0395)
+
+
+OBS: cuidado com a divulgação da mesma.
+
+
+
 
 
