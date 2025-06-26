@@ -22,3 +22,5 @@ Integrações > Intração de áudio ( Após liberação do Modulo )
 
 2 - Inserir o Token e Salvar, o limite de utilizando pode colocar o maximo 100000000.
 
+3 - Exite um delay para processar a integração, é o tempo do script do servidor atualizar, as vezes ele pode não autorizar na hora, só aguardar e atualizar a tela F5.
+
