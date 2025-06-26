@@ -20,5 +20,5 @@ Integrações > Intração de áudio ( Após liberação do Modulo )
 
 1 - Habilitar e inserir o token Google.
 
-
+2 - Inserir o Token e Salvar, o limite de utilizando pode colocar o maximo 100000000.
 
