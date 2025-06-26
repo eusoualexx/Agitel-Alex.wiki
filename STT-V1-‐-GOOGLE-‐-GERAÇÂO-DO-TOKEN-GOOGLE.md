@@ -11,7 +11,7 @@
 
 ![image](https://github.com/user-attachments/assets/a83772c7-6231-432f-bb36-6c71677fadde)
 
-3 - APi e servições.
+3 - APi e Serviços.
 
 ![image](https://github.com/user-attachments/assets/f96ea451-3fa3-4ef2-9ad8-b2230dfaaa46)
 
